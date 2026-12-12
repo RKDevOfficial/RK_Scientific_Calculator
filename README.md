@@ -1,11 +1,11 @@
-# RK Scientific Calculator — v1.0 source release
+﻿# RK Scientific Calculator â€” v1.0 source release
 
 An offline Windows-oriented desktop scientific calculator with a PySide6 interface and SQLite history. The calculator and graph parser use a bounded AST allowlist, not unrestricted `eval`.
 
 ## Features
 - Real-number arithmetic, trigonometry, logarithms, factorial, memory, Ans, DEG/RAD, dark/light themes and keyboard entry.
 - Persistent local calculation history, history reuse and CSV export (formula-like expressions are prefixed with an apostrophe for spreadsheet safety).
-- Approximate polynomial equation solver, degrees 1–4, including complex roots. Use explicit multiplication, e.g. `x^2-5*x+6=0`.
+- Approximate polynomial equation solver, degrees 1â€“4, including complex roots. Use explicit multiplication, e.g. `x^2-5*x+6=0`.
 - Single-function graphing with adjustable bounds, degree/radian mode, zoom, pan and image save via Matplotlib. Finite sampling may miss discontinuities.
 - Nine unit categories including temperature, mass, length, speed, area, volume, time, angles and data size.
 
@@ -38,19 +38,20 @@ Double precision floating point, not exact symbolic arithmetic; solver limited t
 ## Application Demo
 
 ### Scientific Calculator
-![Calculator](demo/screenshots/scientific-calculator.png)
+![Calculator](demo/screenshots/01-scientific-calculator.png)
 
 ### Equation Solver
-![Equation Solver](demo/screenshots/equation-solver.png)
+![Equation Solver](demo/screenshots/04-equation-solver.png)
 
 ### Interactive Graph Plotting
 ![Graph Plotting](demo/screenshots/graph-plotting.png)
 
 ### Unit Converter
-![Unit Converter](demo/screenshots/unit-converter.png)
+![Unit Converter](demo/screenshots/06-unit-converter.png)
 
 ### Calculation History
 ![History](demo/screenshots/calculation-history.png)
 
 ### Light Theme
 ![Light Theme](demo/screenshots/light-theme.png)
+
