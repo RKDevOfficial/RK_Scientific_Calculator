@@ -34,3 +34,23 @@ Source execution keeps history and settings in `data/` beside main.py. Packaged 
 
 ## Limitations and verification
 Double precision floating point, not exact symbolic arithmetic; solver limited to polynomial equations. `%` typed directly means modulo, while the percent button wraps an expression in `percent(...)`. Graphs sample 501 points and do not guarantee detection of asymptotes. `Ans` and `M` are session-dependent. Core automated tests passed and all source files compiled in the development environment. Qt GUI and Windows packaging must be tested on Windows before tagging a release. No executable is included in the source archive.
+
+## Application Demo
+
+### Scientific Calculator
+![Calculator](demo/screenshots/scientific-calculator.png)
+
+### Equation Solver
+![Equation Solver](demo/screenshots/equation-solver.png)
+
+### Interactive Graph Plotting
+![Graph Plotting](demo/screenshots/graph-plotting.png)
+
+### Unit Converter
+![Unit Converter](demo/screenshots/unit-converter.png)
+
+### Calculation History
+![History](demo/screenshots/calculation-history.png)
+
+### Light Theme
+![Light Theme](demo/screenshots/light-theme.png)
